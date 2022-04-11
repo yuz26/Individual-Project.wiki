@@ -27,5 +27,8 @@ Required Components
 •	Infrared receiver
 ***
 Schematic Circuit
+
 ![ad5822ac14a044943dd4139e17b021a](https://user-images.githubusercontent.com/60633755/162649558-e18092bc-f946-4855-86e4-0ee6db78ef44.png)
+
+
 
