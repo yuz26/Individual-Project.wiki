@@ -10,10 +10,11 @@ This circuit is very simple, it will not serve to give it a medical use, but you
 
 Required Components
 •	1xArduino
-•	1x buzzer.
+
+•	1x buzzer
 •	2x electrolytic capacitor 1uf
 •	2x ceramic capacitors 104 or 0.1uf
-•	1x 4.7k ohm resistor 
+•	1x 4.7k ohm resistor  
 •	1x 1.8k ohm resistor
 •	2x 68k ohm resistor
 •	2x 39k ohm resistor
