@@ -1,6 +1,6 @@
-Welcome to ECE 387
+# Welcome to ECE 387
 ***
-Heart Rate Monitor
+# Introduction of Heart Rate Monitor
 ***
 In this project, a Heart Rate Monitor will be made with Arduino and Infrared Sensors. We will be able to monitor the heart rate, just by putting the index finger on an infrared sensor, to carry it out we will mount an electronic circuit capable of detecting the infrared rays reflected by the blood circulation in the finger. As each pulse, the reflection waxes and wanes, and the amount of light detected by the infrared receiver varies.
 For this, an infrared emitting LED and an infrared receiver or photodiode will be used. These will be placed as close together as possible and helping us with a piece of heat shrink will protect the receiver so that it does not get light from the sides.
@@ -29,6 +29,26 @@ Required Components
 Schematic Circuit
 
 ![ad5822ac14a044943dd4139e17b021a](https://user-images.githubusercontent.com/60633755/162649558-e18092bc-f946-4855-86e4-0ee6db78ef44.png)
+
+***
+The program to be loaded into the Arduino is very simple, what it does is read the value of the analog input (A0) where the output of the amplifier circuit will be connected, and then sends this data through the serial port - USB, to be displayed in the serial plotter of the Arduino IDE.
+Additionally, the program will use the pulses read, to be able to turn on and off both an LED and a buzzer where a beep will be heard with each beat.
+
+***
+# Introduction of Sensor
+
+![26be4b871677137d336b3257e578250](https://user-images.githubusercontent.com/60633755/162650113-aaf629da-a586-4dec-a71d-6f5eab3708a7.png)
+
+
+***
+# How is it works?
+
+![7e5cb5613bdef89bf5db6709fc0f011](https://user-images.githubusercontent.com/60633755/162650196-92cdf893-2998-4305-9ffc-8478ad2c3118.png)
+
+# Connect with Arduino
+
+![47e1e85c941c54b66f64b9538be345b](https://user-images.githubusercontent.com/60633755/162650693-d3552af7-55de-43a8-8cb0-e43fd9f0bc42.png)
+
 
 
 
