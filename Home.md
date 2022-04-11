@@ -40,6 +40,8 @@ Additionally, the program will use the pulses read, to be able to turn on and of
 
 ![26be4b871677137d336b3257e578250](https://user-images.githubusercontent.com/60633755/162650113-aaf629da-a586-4dec-a71d-6f5eab3708a7.png)
 
+When you put your fingers on it, it can show your heart rate through your finger, and I put the figure to show how it works 
+
 
 ***
 # How is it works?
@@ -49,6 +51,8 @@ Additionally, the program will use the pulses read, to be able to turn on and of
 # Connect with Arduino
 
 ![47e1e85c941c54b66f64b9538be345b](https://user-images.githubusercontent.com/60633755/162650693-d3552af7-55de-43a8-8cb0-e43fd9f0bc42.png)
+
+When you put your finger on the two white senesors, the Arduino will show the graph on the computer to show your heart rate.
 
 
 
